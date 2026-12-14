@@ -1,4 +1,4 @@
-# Agri Bot — Offline-First Advisory PWA & RAG Knowledge System
+# Agri Bot — Advisory PWA & RAG Knowledge System
 
 Is a Progressive Web App (PWA) and Retrieval-Augmented Generation (RAG) assistant built to deliver reliable, advisory and automated doubt resolution to field users.
 
